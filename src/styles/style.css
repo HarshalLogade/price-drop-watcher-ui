@@ -1,0 +1,62 @@
+/*
+body
+navbar
+container
+form
+table
+button
+*/
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  margin: 0;
+}
+
+/* Navbar */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2563eb;
+  color: white;
+  padding: 15px 40px;
+}
+
+.nav-links a {
+  margin-left: 20px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Main container */
+
+.container {
+  width: 600px;
+  margin: 50px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+}
+
+/* Form */
+
+form {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  padding: 8px;
+  flex: 1;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  cursor: pointer;
+}
